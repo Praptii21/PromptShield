@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-12-02T01:52:35",
+  "model": "mock-llm-v1",
+  "detector": "heuristic-regex-v1",
+  "python": "3.11.9",
+  "n_samples": 30
+}
